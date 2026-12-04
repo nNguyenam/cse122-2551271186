@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 16px;
+  background-color: #f1f5f9;
+  color: #334155;
+  font-family: "Times New Roman", Times, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trang-lien-he {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.the-form {
+  width: 100%;
+  max-width: 660px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+.dau-form {
+  background-color: #0f766e;
+  color: #FFFFFF;
+  padding: 20px 26px;
+}
+
+.dau-form h1 {
+  margin: 0 0 6px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.dau-form p {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  color: #f0fdfa;
+}
+
+.noi-dung-form {
+  padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.nhom-truong label {
+  margin-bottom: 6px;
+  color: #334155;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nhom-truong input,
+.nhom-truong select,
+.nhom-truong textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+}
+
+.nhom-truong input:focus,
+.nhom-truong select:focus,
+.nhom-truong textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+}
+
+.nhom-truong textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.nhom-dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nhom-dong-y input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #0f766e;
+  cursor: pointer;
+}
+
+.nhom-dong-y label {
+  color: #334155;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nhom-nut {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nut {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+.nut-gui:hover {
+  background-color: #0d5e57;
+}
+
+.nut-nhap-lai {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.nut-nhap-lai:hover {
+  background-color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .dau-form,
+  .noi-dung-form {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+}
