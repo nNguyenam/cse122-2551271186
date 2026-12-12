@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 16px;
+  background-color: #fcfaf2;
+  color: #1f2933;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.trang-bai-viet {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.dau-bai h1 {
+  margin: 0 0 18px;
+  color: #E65100;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.dau-bai h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+
+.noi-dung-bai p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.65;
+  text-align: justify;
+}
+
+.noi-dung-bai p:last-child {
+  margin-bottom: 0;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+  padding-right: 8px;
+  padding-top: 2px;
+}
+
+.khung-anh {
+  margin: 0;
+}
+
+.khung-anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.hop-am-thuc {
+  border: 2px solid #2E7D32;
+  background-color: #f4fbf4;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.hop-am-thuc h2 {
+  margin: 0 0 10px;
+  color: #2E7D32;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 700;
+}
+
+.hop-am-thuc ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 32px;
+}
+
+.hop-am-thuc li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+  break-inside: avoid;
+}
+
+@media (max-width: 640px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .hop-am-thuc ul {
+    columns: 1;
+  }
+}
