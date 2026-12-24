@@ -1,0 +1,145 @@
+:root {
+  --accent: #c2410c;
+  --accent-dark: #9a3412;
+  --border-card: #fed7aa;
+  --error: #dc2626;
+  --error-bg: #fef2f2;
+  --valid: #16a34a;
+  --card-bg: #FFFFFF;
+  --page-bg: #fff7ed;
+  --text: #1e293b;
+  --muted: #64748b;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+::selection { background: var(--accent); color: #fff; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px 14px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 560px;
+}
+
+.the-dk {
+  width: 100%;
+  background: var(--card-bg);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+.tieu-de {
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.tieu-de h1 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  color: var(--accent);
+}
+
+.tieu-de p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.truong {
+  margin-bottom: 14px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.truong input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: var(--text);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.truong input.loi {
+  border: 2px solid var(--error);
+  background: var(--error-bg);
+}
+
+.truong input.ok {
+  border: 2px solid var(--valid);
+  background: #ffffff;
+}
+
+.tb {
+  min-height: 18px;
+  margin-top: 4px;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.tb.loi { color: var(--error); }
+.tb.ok { color: var(--valid); }
+
+.nut-dk {
+  width: 100%;
+  margin-top: 6px;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 0.2s ease;
+}
+
+.nut-dk:hover { background: var(--accent-dark); }
+
+.ket-qua-gui {
+  min-height: 20px;
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--valid);
+}
+
+:focus-visible { outline: 3px solid #fb923c; outline-offset: 2px; }
+
+@media (max-width: 420px) {
+  .the-dk { padding: 18px 14px; }
+}
+
+@media (prefers-contrast: more) {
+  .the-dk { border-width: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+@media print {
+  body { background: #ffffff; }
+  .nut-dk { display: none; }
+}
