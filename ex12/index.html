@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 12: Ứng dụng In lịch tờ theo Ngày - Tháng - Năm bằng HTML5, CSS3 và JavaScript.">
+  <meta name="theme-color" content="#1565C0">
+  <meta name="color-scheme" content="light">
+  <meta name="author" content="2551271186">
+  <title>Bài 12 — In lịch tờ theo Ngày – Tháng – Năm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-bai">
+    <h1 class="sr-only">Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</h1>
+
+    <section aria-label="Tờ lịch bloc">
+      <div class="to-lich" id="ket-qua" aria-live="polite">
+        <div class="nam" id="cal-year">2026</div>
+        <div class="thang" id="cal-month">Tháng 12</div>
+        <div class="ngay" id="cal-day">24</div>
+        <div class="thu" id="cal-weekday">Thứ Năm</div>
+      </div>
+    </section>
+
+    <p class="chao" id="loi-chao" aria-live="polite">Chào buổi tối!</p>
+
+    <form id="form-lich" novalidate>
+      <div class="field-group">
+        <label for="day-input">Ngày</label>
+        <input id="day-input" name="day" type="number" min="1" max="31" required>
+      </div>
+      <div class="field-group">
+        <label for="month-input">Tháng</label>
+        <input id="month-input" name="month" type="number" min="1" max="12" required>
+      </div>
+      <div class="field-group">
+        <label for="year-input">Năm</label>
+        <input id="year-input" name="year" type="number" min="1900" max="2100" required>
+      </div>
+      <button type="submit" id="print-btn" class="btn-submit">In lịch</button>
+    </form>
+
+    <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
