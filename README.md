@@ -57,12 +57,5 @@ cse122-2551271186/
 | ex22 — Chế độ Tối / Sáng | https://nnguyenam.github.io/cse122-2551271186/ex22/ |
 | ex23 — Thư viện ảnh Hover | https://nnguyenam.github.io/cse122-2551271186/ex23/ |
 | ex24 — Bảng giá khoá học | https://nnguyenam.github.io/cse122-2551271186/ex24/ |
-| ex25 — Trang du lịch với Navbar & Grid | https://nnguyenam.github.io/cse122-2551271186/ex25/ |
-| ex26 — Form đăng ký CLB Lập trình Web | https://nnguyenam.github.io/cse122-2551271186/ex26/ |
-| ex27 — Danh lam thắng cảnh với Card, Dialog & Accordion | https://nnguyenam.github.io/cse122-2551271186/ex27/ |
-| ex28 — Trình chiếu ảnh Carousel & Tabs | https://nnguyenam.github.io/cse122-2551271186/ex28/ |
-| ex29 — Bảng dữ liệu sinh viên & Phân trang | https://nnguyenam.github.io/cse122-2551271186/ex29/ |
-| ex30 — Bảng điều khiển quản trị Admin Dashboard | https://nnguyenam.github.io/cse122-2551271186/ex30/ |
-
 
 
